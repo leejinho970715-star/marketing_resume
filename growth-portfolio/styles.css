@@ -106,6 +106,31 @@
   font-weight: 700;
   color: var(--green);
 }
+.month-growth {
+  margin: 20px 0 0;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--green);
+}
+.month-growth strong {
+  display: block;
+  margin-top: 3px;
+  font-size: 24px;
+  line-height: 1.45;
+  letter-spacing: -.03em;
+}
+.chart-bar.partial {
+  fill: #c0d4bc;
+  stroke: var(--green);
+  stroke-width: 2;
+  stroke-dasharray: 5 4;
+}
+.metric-table small {
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+}
 .proof-period {
   margin: 22px 0 10px;
   font-size: 14px;
@@ -208,6 +233,8 @@
 }
 @media print {
   .hero h1 { font-size: 29px; }
+  .month-growth { margin-top: 13px; }
+  .month-growth strong { font-size: 22px; }
   .live-breakdown { margin-top: 16px; padding-top: 12px; }
   .live-breakdown dd { font-size: 20px; }
   .proof-period { margin-top: 16px; }
@@ -220,4 +247,12 @@
   .weekly-metric dd { font-size: 22px; }
   .latest-intro { font-size: 14px; margin: 15px 0 20px; }
   .blog-latest + .analytics-grid { break-before: page; }
+  #blog .analytics-grid .chart-panel { padding: 14px; }
+  #blog .analytics-grid .chart { margin: 8px 0 3px; }
+  #blog .metric-table th,
+  #blog .metric-table td { padding: 4px 3px; }
+  #blog .chart-note { line-height: 1.6; }
+  #blog .insight-grid { margin-top: 18px; }
+  #blog .insight-grid p { line-height: 1.65; }
+  #blog > .source-note { margin-top: 12px; }
 }
