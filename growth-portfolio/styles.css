@@ -208,6 +208,87 @@
   line-height: 1.85;
   color: var(--muted);
 }
+.hero-geo-note {
+  margin: 20px 0 0;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--green);
+}
+.hero-geo-note a { text-decoration: underline; text-underline-offset: 4px; }
+.hero-geo-note span { display: block; margin-top: 5px; color: var(--muted); }
+.blog-geo {
+  margin: 44px 0;
+  padding-top: 32px;
+  border-top: 1px solid var(--line);
+}
+.blog-geo .section-heading { margin-bottom: 25px; }
+.blog-geo .section-heading h3 {
+  margin: 14px 0 0;
+  font-size: 32px;
+  line-height: 1.5;
+  letter-spacing: -.04em;
+}
+.geo-result {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 32px;
+  align-items: center;
+  padding: 27px 30px;
+  border-radius: 18px;
+  background: var(--green);
+  color: white;
+}
+.geo-metric-label,
+.geo-metric-caption { margin: 0; font-size: 14px; line-height: 1.75; color: #e1eee5; }
+.geo-metric { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; margin: 9px 0; }
+.geo-metric strong { font-size: 64px; line-height: 1.2; letter-spacing: -.04em; }
+.geo-metric span { font-size: 22px; }
+.geo-result-copy { margin: 0; font-size: 16px; line-height: 1.9; }
+.geo-source { margin-top: 17px; }
+.geo-subheading { margin: 29px 0 18px; font-size: 20px; line-height: 1.65; }
+.geo-strategies { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 30px; }
+.geo-strategies article { min-width: 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.geo-strategies h4 { margin: 9px 0 12px; font-size: 20px; line-height: 1.55; letter-spacing: -.025em; }
+.geo-strategies p { margin: 0; font-size: 16px; line-height: 1.85; color: var(--muted); }
+.geo-observation { margin: 21px 0 0; font-size: 14px; line-height: 1.8; color: var(--muted); }
+.geo-next { margin-top: 24px; padding: 20px 24px; border-radius: 12px; background: var(--light); }
+.geo-next strong { color: var(--green); font-size: 16px; }
+.geo-next p { margin: 7px 0 0; font-size: 16px; line-height: 1.85; color: var(--muted); }
+@media screen and (max-width: 600px) {
+  .blog-geo { margin: 34px 0; padding-top: 27px; }
+  .blog-geo .section-heading h3 { font-size: 26px; }
+  .geo-result { grid-template-columns: 1fr; gap: 23px; padding: 23px; }
+  .geo-metric strong { font-size: 52px; }
+  .geo-metric span { font-size: 20px; }
+  .geo-strategies { grid-template-columns: 1fr; gap: 25px; }
+  .geo-strategies h4 { font-size: 19px; }
+  .geo-next { padding: 19px; }
+}
+@media screen and (max-width: 380px) {
+  .geo-result { padding: 21px 18px; }
+  .geo-metric strong { font-size: 48px; }
+}
+@media print {
+  .blog-geo { break-before: page; margin: 0; padding: 12px 0 20px; border: 0; }
+  .blog-geo .section-heading { margin-bottom: 18px; grid-template-columns: minmax(0, 1fr) 88px; }
+  .blog-geo .section-clay { width: 88px; height: 88px; }
+  .blog-geo .section-heading h3 { font-size: 25px; line-height: 1.4; margin-top: 8px; }
+  .geo-result { padding: 19px 22px; gap: 24px; break-inside: avoid; }
+  .geo-metric strong { font-size: 47px; }
+  .geo-metric span { font-size: 20px; }
+  .geo-result-copy { font-size: 14px; line-height: 1.65; }
+  .geo-source { margin-top: 12px; line-height: 1.6; }
+  .geo-subheading { margin: 17px 0 13px; font-size: 18px; }
+  .geo-strategies { gap: 17px 23px; break-inside: avoid; }
+  .geo-strategies article { padding-top: 11px; break-inside: avoid; }
+  .geo-strategies h4 { font-size: 17px; margin: 7px 0 9px; }
+  .geo-strategies p { font-size: 14px; line-height: 1.65; }
+  .blog-geo .source-links { margin-top: 15px; }
+  .geo-observation { margin-top: 13px; line-height: 1.6; }
+  .geo-next { margin-top: 16px; padding: 14px 17px; break-inside: avoid; }
+  .geo-next strong { font-size: 14px; }
+  .geo-next p { font-size: 14px; line-height: 1.65; margin-top: 5px; }
+}
 @media screen and (max-width: 850px) {
   .hero h1 { font-size: 43px; }
   .proof-strip--weekly { grid-template-columns: 1fr 1fr; gap: 22px 0; }

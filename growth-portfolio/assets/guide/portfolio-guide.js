@@ -87,12 +87,12 @@
       sections: [['b2b', 'CRM 제작 범위 보기'], ['customer-data', '운영 확장 방향 보기']], follow: ['customer-data', 'evidence'],
     },
     {
-      id: 'seo', title: 'SEO·GEO 역량', question: 'SEO·GEO와 검색 등록은 어떤 경험이 있나요?',
-      aliases: ['seo', 'geo', '메타태그', '메타정보', '검색등록', '서치콘솔', 'searchconsole', '사이트맵', '색인', '크롤러', '검색최적화', 'ogimage'],
-      lead: 'HTML 메타태그와 정보 구조를 작성하고, Google Search Console에서 사이트맵 제출·색인 요청을 직접 진행한 경험이 있습니다.',
-      points: ['title·description·canonical, 시맨틱 HTML과 OG 공유 미리보기를 구성합니다.', 'sitemap.xml·robots.txt·내부 링크 등 검색 접근성을 고려합니다.', '명확한 제목·핵심 설명·출처·질문에 답하는 콘텐츠 구조로 AI 검색을 고려한 웹을 설계합니다.'],
-      note: '검색 순위나 생성형 AI의 인용을 보장하는 역량으로 설명하지 않습니다. GEO는 콘텐츠·접근성 설계 관점으로 소개합니다.',
-      sections: [['search-optimization', 'SEO·GEO 경험 보기'], ['ione-renewal', '실제 메타태그 근거 보기']], follow: ['ione', 'blog'],
+      id: 'seo', title: 'SEO·GEO 성과·역량', question: '블로그의 SEO·GEO 전략과 AI 인용 성과는 무엇인가요?',
+      aliases: ['seo', 'geo', '메타태그', '메타정보', '검색등록', '서치콘솔', 'searchconsole', '사이트맵', '색인', '크롤러', '검색최적화', 'ogimage', 'ai인용', '인용성과', '인용', '202000', '20만2천', '20만'],
+      lead: '2026.09.30~11.30 블로그 AI 인용은 202,000회입니다. 블로그 프로필에서 본인에게 표시되는 지표를 본인이 확인해 제공한 수치입니다.',
+      points: ['공개 글에서 확인한 운영 방식: 구체적인 질문형 제목, 첫 문단의 핵심 답변, 절차·체크리스트, 공식 출처·확인 날짜.', '실손보험 글에서 건강보험 글로 연결하는 등 관련 질문을 내부 링크로 이어갔습니다.', '다음 전략은 질문별 핵심 글·후속 글 연결, 출처·날짜 재점검, 인용과 유입·재방문의 구분 관찰입니다.', '직접 제작한 웹에서는 HTML 메타태그·시맨틱 구조를 작성하고 Google Search Console 사이트맵 제출·색인 요청을 진행했습니다.'],
+      note: 'AI 인용 수치는 본인 제공이며 조회수·방문자와 집계 기준이 다릅니다. 공개 글의 구성상 강점과 수치의 인과관계를 단정하지 않고, 실제 운영 방식과 다음 전략을 구분합니다.',
+      sections: [['blog-geo', '블로그 GEO 성과·전략 보기'], ['search-optimization', '웹 SEO·GEO 경험 보기']], follow: ['ione', 'blog'],
     },
     {
       id: 'ads', title: '광고 게재·보고서', question: '광고 관련 도구는 어떤 범위까지 다룰 수 있나요?',
