@@ -337,3 +337,39 @@
   #blog .insight-grid p { line-height: 1.65; }
   #blog > .source-note { margin-top: 12px; }
 }
+
+
+.blog-period { margin: 32px 0; padding: 28px; background: white; border: 1px solid var(--line); border-radius: var(--radius); }
+.blog-period .chart-heading h3 { margin-top: 9px; font-size: 25px; line-height: 1.5; }
+.blog-period .case-status { margin: 0; }
+.period-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.period-table th, .period-table td { padding: 17px 12px; border-bottom: 1px solid var(--line); text-align: left; line-height: 1.7; }
+.period-table thead th { font-size: 14px; color: var(--muted); font-weight: 600; }
+.period-table td strong { color: var(--green); }
+.period-summary { margin-top: 25px; padding: 23px 25px; border-radius: 12px; background: var(--light); }
+.period-summary > span { display: block; font-size: 14px; color: var(--muted); }
+.period-summary > strong { display: block; margin-top: 9px; font-size: 28px; line-height: 1.5; color: var(--green); }
+.period-summary small { font-size: 18px; white-space: nowrap; }
+.period-summary p { margin: 10px 0 0; font-size: 16px; line-height: 1.8; color: var(--muted); }
+@media screen and (max-width: 600px) {
+ .blog-period { margin: 28px 0; padding: 22px 18px; }
+ .blog-period .chart-heading { gap: 17px; }
+ .blog-period .chart-heading h3 { font-size: 22px; }
+ .period-table { font-size: 14px; }
+ .period-table th, .period-table td { padding: 14px 5px; }
+ .period-table tbody th { white-space: nowrap; font-weight: 500; }
+ .period-table thead th:first-child { width: 38%; }
+ .period-table thead th:nth-child(2) { width: 27%; }
+ .period-summary { padding: 20px 17px; }
+ .period-summary > strong { font-size: 25px; }
+ .period-summary small { display: block; margin-top: 3px; }
+}
+@media print {
+ .blog-period { break-before: page; margin: 0 0 24px; padding: 22px; }
+ .blog-period .chart-heading h3 { font-size: 23px; }
+ .period-table, .period-summary { break-inside: avoid; }
+ .period-table th, .period-table td { padding: 15px 10px; }
+ .period-summary > strong { font-size: 25px; }
+ .period-summary p { font-size: 14px; }
+ .blog-period + .analytics-grid { break-before: page; }
+}
