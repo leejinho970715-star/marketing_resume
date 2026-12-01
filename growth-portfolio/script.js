@@ -1,9 +1,9 @@
 'use strict';
 const metrics = {
-  views: { label: '조회수', unit: '회', values: [111, 233, 3771, 3689] },
-  visitors: { label: '순방문자', unit: '명', values: [60, 106, 3214, null] }
+  views: { label: '조회수', unit: '회', values: [111, 233, 3771, 15842] },
+  visitors: { label: '순방문자', unit: '명', values: [60, 106, 3214, 13081] }
 };
-const metricPeriods = ['2026년 8월', '2026년 9월', '2026년 10월 전체', '2026년 11월 1~13일'];
+const metricPeriods = ['2026년 8월', '2026년 9월', '2026년 10월 전체', '2026년 11월 전체'];
 document.querySelectorAll('[data-metric]').forEach(button => {
   button.addEventListener('click', () => {
     const data = metrics[button.dataset.metric];
@@ -19,7 +19,7 @@ document.querySelectorAll('[data-metric]').forEach(button => {
       label.textContent = value === null ? '집계 중' : value.toLocaleString('ko-KR');
       label.setAttribute('y', String(190 - height));
     });
-    document.querySelector('#chart-title').textContent = `월간 ${data.label} · 11월은 부분 집계`;
+    document.querySelector('#chart-title').textContent = `월간 ${data.label} · 8~11월 최종 집계`;
     document.querySelector('#chart-unit').textContent = `단위: ${data.unit}`;
     document.querySelector('#chart-desc').textContent = data.values.map((value, index) => {
       const amount = value === null ? '집계 중' : `${value.toLocaleString('ko-KR')}${data.unit}`;
