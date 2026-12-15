@@ -168,7 +168,13 @@
   const element = (tag, className, text) => {
     const node = document.createElement(tag);
     if (className) node.className = className;
-    if (text) node.textContent = text;
+    if (text && (tag === 'p' || tag === 'li')) {
+      const sentences = text.split(/(?<=다\.)\s*(?=\S)/u);
+      sentences.forEach((sentence, index) => {
+        if (index) node.append(document.createElement('br'));
+        node.append(document.createTextNode(sentence));
+      });
+    } else if (text) node.textContent = text;
     return node;
   };
   const scrollLog = node => {

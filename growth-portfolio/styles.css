@@ -401,3 +401,35 @@
  .baseline-growth strong { font-size: 14px; }
  .analytics-grid--single > .chart-panel { gap: 0 20px; }
 }
+
+/* Keep sentence-separated print content together without shrinking the type. */
+@media print {
+ .blog-geo .section-heading { margin-bottom: 12px; }
+ .geo-strategies { gap: 13px 23px; }
+ .geo-strategies p { line-height: 1.5; }
+ .geo-strategies h4 { margin-bottom: 6px; }
+ .geo-subheading { margin: 13px 0 10px; }
+ .geo-observation { margin-top: 10px; line-height: 1.5; }
+ .geo-next { margin-top: 12px; padding: 11px 15px; }
+ .geo-next p { line-height: 1.5; }
+ .renewal-overview .intro { line-height: 1.55; margin-bottom: 13px; }
+ .renewal-changes { gap: 13px 20px; margin-top: 16px; }
+ .renewal-changes article { padding: 9px 0 0; }
+ .renewal-changes h3 { margin: 5px 0 7px; font-size: 17px; }
+ .renewal-changes p { line-height: 1.55; }
+ .renewal-overview .case-summary { margin-top: 12px; padding: 10px 14px; line-height: 1.5; }
+ .renewal-overview > .source-note { line-height: 1.5; margin-top: 9px; }
+ .seo-evidence .intro { margin-bottom: 14px; line-height: 1.55; }
+ .seo-evidence > h3 { margin-bottom: 12px; }
+ .seo-evidence .meta-proof pre { padding: 12px 14px; line-height: 1.5; }
+ .seo-evidence .meta-proof > .source-note { padding: 8px 14px; line-height: 1.5; }
+ .seo-evidence .seo-intent-grid { margin-top: 16px; gap: 16px; }
+ .seo-evidence .seo-intent-grid p { line-height: 1.5; margin-bottom: 8px; }
+ .seo-evidence > .source-note { line-height: 1.5; margin-top: 12px; }
+ #customer-data .intro { line-height: 1.55; margin-bottom: 15px; }
+ #customer-data .db-flow { gap: 13px; margin: 16px 0; }
+ #customer-data .db-flow article { padding: 13px; }
+ #customer-data .db-flow p, #customer-data .db-use-cases p { line-height: 1.55; }
+ #customer-data .db-use-cases { gap: 16px; margin: 17px 0; }
+ #customer-data .scope-note { margin-top: 13px; padding: 11px 15px; line-height: 1.55; }
+}
