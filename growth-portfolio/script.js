@@ -42,6 +42,20 @@ document.querySelectorAll('[data-filter]').forEach(button => {
 });
 document.querySelector('.print-button').addEventListener('click', () => window.print());
 
+const topButton = document.querySelector('.back-to-top');
+if (topButton) {
+  const updateTopButton = () => { topButton.hidden = window.scrollY < 500; };
+  window.addEventListener('scroll', updateTopButton, { passive: true });
+  window.addEventListener('pageshow', updateTopButton);
+  topButton.addEventListener('click', () => {
+    const heading = document.querySelector('#hero-title');
+    heading.setAttribute('tabindex', '-1');
+    heading.focus({ preventScroll: true });
+    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  });
+  updateTopButton();
+}
+
 // Keep SVG labels readable when the chart scales to a narrow screen.
 const chart = document.querySelector('.chart');
 new ResizeObserver(entries => {

@@ -402,7 +402,15 @@
  .analytics-grid--single > .chart-panel { gap: 0 20px; }
 }
 
-/* Keep sentence-separated print content together without shrinking the type. */
+/* Floating navigation sits above the portfolio guide launcher. */
+.back-to-top { position: fixed; right: max(24px, env(safe-area-inset-right)); bottom: calc(max(22px, env(safe-area-inset-bottom)) + 96px); z-index: 65; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; width: 56px; min-height: 58px; padding: 6px; border: 1px solid #b9cdb5; border-radius: 17px; background: #f7faf2; color: var(--green); box-shadow: 0 5px 20px #173f2c18; font-family: inherit; font-size: 14px; font-weight: 700; line-height: 1.4; cursor: pointer; }
+.back-to-top[hidden] { display: none; }
+.back-to-top:hover { background: #e8efe4; border-color: var(--green); }
+.back-to-top:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
+.portfolio-guide:has(.guide-panel:not([hidden])) ~ .back-to-top { visibility: hidden; pointer-events: none; }
+@media screen and (max-width: 600px) {
+ .back-to-top { right: max(12px, env(safe-area-inset-right)); bottom: calc(max(12px, env(safe-area-inset-bottom)) + 96px); width: 56px; }
+}
 @media print {
  .blog-geo .section-heading { margin-bottom: 12px; }
  .geo-strategies { gap: 13px 23px; }
