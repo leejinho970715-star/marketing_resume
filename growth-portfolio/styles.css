@@ -408,8 +408,15 @@
 .back-to-top:hover { background: #e8efe4; border-color: var(--green); }
 .back-to-top:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
 .portfolio-guide:has(.guide-panel:not([hidden])) ~ .back-to-top { visibility: hidden; pointer-events: none; }
+.mobile-utility-bar { display: none; }
 @media screen and (max-width: 600px) {
  .back-to-top { right: max(12px, env(safe-area-inset-right)); bottom: calc(max(12px, env(safe-area-inset-bottom)) + 96px); width: 56px; }
+}
+@media screen and (max-width: 850px) {
+ body:has(.mobile-utility-bar) { padding-bottom: calc(112px + env(safe-area-inset-bottom)); }
+ .mobile-utility-bar { display: block; position: fixed; inset: auto 0 0; height: calc(104px + env(safe-area-inset-bottom)); z-index: 64; background: #f7f7f2; border-top: 1px solid var(--line); box-shadow: 0 -4px 16px #173f2c08; }
+ .back-to-top { left: max(20px, env(safe-area-inset-left)); right: auto; bottom: calc(24px + env(safe-area-inset-bottom)); }
+ body .portfolio-guide { right: max(12px, env(safe-area-inset-right)); bottom: calc(12px + env(safe-area-inset-bottom) + var(--guide-keyboard-inset, 0px)); }
 }
 @media print {
  .blog-geo .section-heading { margin-bottom: 12px; }
