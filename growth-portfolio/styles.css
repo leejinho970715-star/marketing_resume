@@ -409,6 +409,10 @@
 .back-to-top:focus-visible { outline: 3px solid var(--green); outline-offset: 4px; }
 .portfolio-guide:has(.guide-panel:not([hidden])) ~ .back-to-top { visibility: hidden; pointer-events: none; }
 .mobile-utility-bar { display: none; }
+.footer-credit { min-width: 0; }
+.footer-credit p { margin: 0; font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }
+.footer-credit p + p { margin-top: 4px; }
+.footer-credit .footer-data-note { margin-top: 10px; }
 @media screen and (max-width: 600px) {
  .back-to-top { right: max(12px, env(safe-area-inset-right)); bottom: calc(max(12px, env(safe-area-inset-bottom)) + 96px); width: 56px; }
 }
