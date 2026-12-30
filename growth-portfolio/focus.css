@@ -1,0 +1,8 @@
+.more-proof{width:min(90%,1300px);margin:18px auto;min-width:0}
+.more-proof>summary{cursor:pointer;font-size:clamp(15px,1.2vw,19px);font-weight:600;color:inherit;list-style:none;border:1px solid #a599ca61;display:flex;align-items:center;justify-content:space-between;gap:10px;line-height:1.45;border-radius:18px;padding:18px 22px;word-break:keep-all}
+.more-proof>summary::-webkit-details-marker{display:none}
+.more-proof>summary:after{content:'＋';font-size:20px}
+.more-proof[open]>summary:after{content:'−'}
+.more-proof>summary:hover{background:#a599ca17}
+.more-proof>.section{max-width:100%;padding-block:54px}
+.more-proof>summary{border-color:#b9cbbb;color:#194e38}.more-proof>summary:hover{background:#e6efe4}.section>.more-proof,.blog-geo>.more-proof{width:100%}.more-proof>.section{margin-inline:auto}.hero #hero-title{font-size:clamp(30px,3.2vw,54px);word-break:keep-all}.hero .hero-geo-note{margin:18px 0}.hero .hero-copy{margin-bottom:20px}@media print{.more-proof>summary{display:none}}
