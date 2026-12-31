@@ -63,3 +63,19 @@ body:has(#main-visual) .glance-metrics .award-title{display:block;width:100%;mar
  .glance-head>span{font-size:14px}
 }
 @media print{.at-a-glance .glance-head{display:grid!important;grid-template-columns:minmax(0,1fr) 34mm;gap:0 6mm}.at-a-glance .glance-head img.resume-photo{grid-column:2;grid-row:1/4;height:34mm;width:34mm}.at-a-glance .glance-head p{grid-column:1;font-size:12pt}}
+
+@media screen{
+body footer.resume-bottom{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;align-items:center;gap:28px 14px;justify-items:stretch;height:auto;padding-block:36px}
+body footer.variant2{display:block!important}
+body footer.resume-bottom .resume-switch{display:grid!important;position:static!important;grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,780px);justify-self:center;margin:0 auto;gap:14px;padding:0}
+body footer.variant2 .resume-switch{padding-inline:20px;margin-bottom:32px}
+body footer.resume-bottom .resume-switch a{display:flex!important;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;margin:0;width:100%;min-width:0;min-height:54px;padding:13px 8px;border:1px solid #776d91;border-radius:14px;background:#302b40;color:white;line-height:1.4;font-size:clamp(13px,1.25vw,16px);font-weight:500;letter-spacing:-.035em;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+body footer.variant1 .resume-switch a{border-radius:2px;background:#222948;border-color:#7f8ab2}
+body footer.variant2 .resume-switch a{border-radius:8px;color:white;background:#184e40;border-color:#184e40}
+body footer.resume-bottom .resume-switch a:is(:hover,:focus-visible){color:#161220;background:#e5dcff}
+body footer.variant1 .resume-switch a:is(:hover,:focus-visible){background:#ceff78}
+body footer.variant2 .resume-switch a:is(:hover,:focus-visible){background:#e2f0dc;color:#103f31}
+@media(max-width:700px){body footer.resume-bottom,body footer.resume-bottom .resume-switch{grid-template-columns:minmax(0,1fr)!important;text-align:center;justify-items:center;gap:12px}body footer.resume-bottom .resume-switch{max-width:400px;margin-bottom:18px}body footer.resume-bottom .resume-switch a{font-size:clamp(12px,3.55vw,15px)}}
+}
+@media print{footer .resume-switch{display:none!important}}
+
