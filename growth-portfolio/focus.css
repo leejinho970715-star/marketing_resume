@@ -78,4 +78,13 @@ body footer.variant2 .resume-switch a:is(:hover,:focus-visible){background:#e2f0
 @media(max-width:700px){body footer.resume-bottom,body footer.resume-bottom .resume-switch{grid-template-columns:minmax(0,1fr)!important;text-align:center;justify-items:center;gap:12px}body footer.resume-bottom .resume-switch{max-width:400px;margin-bottom:18px}body footer.resume-bottom .resume-switch a{font-size:clamp(12px,3.55vw,15px)}}
 }
 @media print{footer .resume-switch{display:none!important}}
+/* 콘텐츠 마케터 개편: 핵심 소개 그리드 정렬 */
+.at-a-glance .glance-metrics{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(16px,2vw,28px);align-items:stretch}
+.at-a-glance .glance-metrics>*{min-width:0}
+.at-a-glance .glance-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);align-items:stretch}
+.at-a-glance .glance-cards article{min-width:0;height:100%;box-sizing:border-box}
+.at-a-glance .glance-other{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(16px,2vw,28px);align-items:start}
+.at-a-glance .glance-other>*{min-width:0}
+@media(max-width:990px){.at-a-glance .glance-metrics{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.at-a-glance .glance-cards,.at-a-glance .glance-other{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.at-a-glance .glance-cards,.at-a-glance .glance-other{grid-template-columns:minmax(0,1fr)}}
 
