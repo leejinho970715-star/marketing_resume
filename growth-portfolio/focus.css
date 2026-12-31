@@ -88,3 +88,32 @@ body footer.variant2 .resume-switch a:is(:hover,:focus-visible){background:#e2f0
 @media(max-width:990px){.at-a-glance .glance-metrics{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.at-a-glance .glance-cards,.at-a-glance .glance-other{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.at-a-glance .glance-cards,.at-a-glance .glance-other{grid-template-columns:minmax(0,1fr)}}main p br,main li br,main dd br{display:inline!important}
 
+
+/* Content SEO case studies */
+.seo-pair,.seo-plan ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.seo-pair figure{margin:0}
+.seo-pair img{display:block;width:100%;height:auto;border:1px solid #d4dfd7;border-radius:15px}
+.seo-pair figcaption,.seo-note,.seo-plan p,.seo-plan li{color:#415852;line-height:1.78;word-break:keep-all;overflow-wrap:break-word}
+.seo-pair figcaption{margin-top:14px;font-size:16px}
+.seo-pair b,.seo-plan b{color:#185b49;margin-right:8px}
+.seo-plan,.seo-note{background:#eaf0e6;border-radius:20px;padding:clamp(22px,3vw,40px);margin:32px 0 0;scroll-margin-top:100px}
+.seo-plan h3{font-size:clamp(22px,2.2vw,30px);line-height:1.4;margin:12px 0;word-break:keep-all}
+.seo-plan ol{list-style:none;grid-template-columns:repeat(3,minmax(0,1fr));margin:24px 0 0;padding:0}
+.seo-plan li{border-top:1px solid #b8cdbd;padding-top:16px;font-size:16px}
+.seo-plan b{display:block;margin-bottom:8px}
+@media screen and (max-width:800px){.seo-pair,.seo-plan ol{grid-template-columns:1fr}.hero #hero-title{font-size:clamp(22px,6.6vw,39px)}}
+@media print{
+#ione,#campaigns{break-before:page!important}
+#experience.at-a-glance{break-after:auto!important}
+.seo-plan,.seo-note{padding:16px;margin-top:18px;break-inside:avoid}
+.seo-plan ol{margin-top:12px;gap:14px}
+.seo-plan h3{font-size:18pt}
+.seo-plan li,.seo-plan p,.seo-note,.seo-pair figcaption{font-size:11pt}
+}
+@media print{
+#campaigns{break-before:auto!important;break-inside:avoid}
+#blog .blog-geo .more-proof{display:block!important}
+#blog .blog-geo{break-before:page!important}
+#blog .blog-geo summary{list-style:none}
+#blog .blog-geo h4{margin-top:10px}
+}
