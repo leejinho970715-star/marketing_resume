@@ -86,5 +86,5 @@ body footer.variant2 .resume-switch a:is(:hover,:focus-visible){background:#e2f0
 .at-a-glance .glance-other{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(16px,2vw,28px);align-items:start}
 .at-a-glance .glance-other>*{min-width:0}
 @media(max-width:990px){.at-a-glance .glance-metrics{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:20px}.at-a-glance .glance-cards,.at-a-glance .glance-other{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.at-a-glance .glance-cards,.at-a-glance .glance-other{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.at-a-glance .glance-cards,.at-a-glance .glance-other{grid-template-columns:minmax(0,1fr)}}main p br,main li br,main dd br{display:inline!important}
 
