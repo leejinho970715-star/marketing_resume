@@ -157,3 +157,15 @@ main #market-hub .seo-plan{margin-top:12px;padding:12px}
 main #experience.brief{break-inside:avoid}
 main .closing{padding-block:8px}
 }
+#career-tools #ads-operations .section-clay{float:right;width:56px;height:56px;margin:0 0 4px 14px;object-fit:contain}
+@media print{#career-tools #ads-operations{break-before:auto!important;page-break-before:auto!important}}
+@media print{
+main #experience.brief{break-before:page!important}
+main #campaigns.section{break-before:page!important}
+main #campaigns #airbnb-campaign{break-before:auto!important;margin-top:8px;padding-top:6px}
+main #campaigns .airbnb-visual img{max-height:320px;object-fit:contain}
+main #blog .chart-panel,main #blog .analytics-grid{break-before:auto!important;margin-top:6px}
+main #blog .weekly-metric{padding:10px}
+main #blog .weekly-metrics{gap:8px;margin-block:6px}
+main #blog .blog-latest{padding:12px;margin-bottom:6px}
+}
