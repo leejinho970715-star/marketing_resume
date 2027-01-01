@@ -110,20 +110,20 @@
   },
   {
     "id": "seo",
-    "title": "SEO와 GEO",
-    "question": "SEO와 GEO에 대해 알려주세요.",
+    "title": "SEO·GEO·AEO",
+    "question": "SEO·GEO·AEO에 대해 알려주세요.",
     "aliases": [
       "검색",
       "인용",
       "seo",
-      "geo"
+      "geo", "aeo"
     ],
-    "lead": "글의 첫 부분에 답을 두고 출처와 관련 글을 연결했습니다. 웹에서는 메타태그를 작성하고 Google Search Console에 사이트맵을 제출해 색인을 요청했습니다.",
+    "lead": "SEO는 검색 의도에 맞춘 제목과 내부 링크, GEO는 공식 출처와 적용 조건, AEO는 첫 문단의 핵심 답변과 체크리스트로 설명할 수 있습니다.",
     "points": [],
     "sections": [
       [
         "blog-geo",
-        "SEO와 GEO 보기"
+        "SEO·GEO·AEO 보기"
       ]
     ],
     "follow": [
