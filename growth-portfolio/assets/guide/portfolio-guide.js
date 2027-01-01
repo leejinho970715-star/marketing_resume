@@ -73,6 +73,17 @@
     "action": null
   },
   {
+    "id": "ai-work",
+    "title": "AI 활용 경험",
+    "question": "AI를 어떻게 활용했나요?",
+    "aliases": ["ai 활용", "ai 도구", "인공지능", "코덱스", "codex", "생성형"],
+    "lead": "Codex를 활용해 이 포트폴리오의 검색 설명과 공유 카드를 만들고, market_hub의 지표 계산 화면을 구현했습니다. 대시보드의 실험 제안은 미리 정한 규칙에 따라 작동합니다.",
+    "points": [],
+    "sections": [["ai-search","검색과 공유"],["ai-build","대시보드 제작"]],
+    "follow": ["market","seo"],
+    "action": null
+  },
+  {
     "id": "market",
     "title": "MARKET_HUB",
     "question": "MARKET_HUB에 대해 알려주세요.",
