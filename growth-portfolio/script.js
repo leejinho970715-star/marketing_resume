@@ -1,45 +1,4 @@
 'use strict';
-const metrics = {
-  views: { label: '조회수', unit: '회', values: [111, 233, 3771, 15842] },
-  visitors: { label: '순방문자', unit: '명', values: [60, 106, 3214, 13081] }
-};
-const metricPeriods = ['2026년 8월', '2026년 9월', '2026년 10월 전체', '2026년 11월 전체'];
-document.querySelectorAll('[data-metric]').forEach(button => {
-  button.addEventListener('click', () => {
-    const data = metrics[button.dataset.metric];
-    document.querySelectorAll('[data-metric]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    const maximum = Math.max(...data.values.filter(value => value !== null));
-    data.values.forEach((value, index) => {
-      const height = value === null ? 0 : value / maximum * 160;
-      const bar = document.querySelector(`[data-bar="${index}"]`);
-      bar.setAttribute('visibility', value === null ? 'hidden' : 'visible');
-      bar.setAttribute('height', String(height));
-      bar.setAttribute('y', String(200 - height));
-      const label = document.querySelector(`[data-value="${index}"]`);
-      label.textContent = value === null ? '집계 중' : value.toLocaleString('ko-KR');
-      label.setAttribute('y', String(190 - height));
-    });
-    document.querySelector('#chart-title').textContent = `월간 ${data.label} · 8~11월 최종 집계`;
-    document.querySelector('#chart-unit').textContent = `단위: ${data.unit}`;
-    document.querySelector('#chart-desc').textContent = data.values.map((value, index) => {
-      const amount = value === null ? '집계 중' : `${value.toLocaleString('ko-KR')}${data.unit}`;
-      return `${metricPeriods[index]} ${amount}`;
-    }).join(', ');
-  });
-});
-document.querySelectorAll('[data-filter]').forEach(button => {
-  button.addEventListener('click', () => {
-    const filter = button.dataset.filter;
-    let count = 0;
-    document.querySelectorAll('[data-filter]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    document.querySelectorAll('.archive-item').forEach(item => {
-      item.hidden = filter !== 'all' && item.dataset.category !== filter;
-      if (!item.hidden) count++;
-    });
-    document.querySelector('.archive-count').textContent = `${button.textContent} ${count}개 항목`;
-    window.ScrollTrigger?.refresh();
-  });
-});
 document.querySelector('.print-button').addEventListener('click', () => window.print());
 
 const topButton = document.querySelector('.back-to-top');
@@ -55,17 +14,6 @@ if (topButton) {
   });
   updateTopButton();
 }
-
-// Keep SVG labels readable when the chart scales to a narrow screen.
-const chart = document.querySelector('.chart');
-new ResizeObserver(entries => {
-  const width = entries[0].contentRect.width;
-  if (!width) return;
-  chart.querySelectorAll('text').forEach(label => {
-    const pixels = label.classList.contains('value') ? 16 : 14;
-    label.style.fontSize = `${pixels * 460 / width}px`;
-  });
-}).observe(chart);
 
 // Content is visible by default. Motion is progressive enhancement only.
 (() => {
@@ -113,7 +61,7 @@ new ResizeObserver(entries => {
       };
       reveal('.hero .eyebrow, .hero h1, .hero-labels, .hero-copy, .hero-actions, .hero-note', '.hero');
       reveal('.growth-card', '.hero', { y: 24, scale: 0.96, duration: 0.85, ease: 'back.out(1.25)' });
-      root.querySelectorAll('.section-heading, .seo-evidence>h3, .airbnb-detail>.section-heading, .closing>div').forEach(item => reveal(item, item));
+      root.querySelectorAll('.brief>h2, .brief-profile, .closing>div').forEach(item => reveal(item, item));
       root.querySelectorAll('.storyline, .insight-grid, .renewal-changes, .comparison-grid, .renewal-gallery, .research-findings, .db-flow, .db-use-cases, .ad-platforms, .campaign-flow, .two-cases').forEach(group => reveal([...group.children], group));
       root.querySelectorAll('.section-clay, .closing-clay').forEach((asset, index) => {
         asset.classList.add('motion-target');

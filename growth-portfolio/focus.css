@@ -123,3 +123,65 @@ body:has(#main-visual) .glance-metrics .award-title{display:block;width:100%;mar
 #blog .blog-geo h4{margin-top:10px}
 }
 @media screen and (min-width:761px){body .footer.resume-bottom{padding-bottom:80px}}
+
+/* Always-visible recruiter summary */
+.brief{border-top:1px solid var(--line);padding:46px 0;word-break:keep-all;overflow-wrap:break-word}
+.brief [id],.brief{scroll-margin-top:95px}
+.brief h2{font-size:clamp(24px,2.4vw,36px);line-height:1.36;letter-spacing:-.04em;margin:0 0 24px}
+.brief h3{font-size:20px;line-height:1.45;letter-spacing:-.025em;margin:0 0 6px}
+.brief p:not(.eyebrow),.resume-rows{font-size:17px;color:#405753;line-height:1.75;margin:0}
+.brief p+h3{margin-top:18px}
+.brief .eyebrow{margin:0 0 14px}
+.brief-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%}
+.brief a{font-weight:650;font-size:15px;color:#175d48;text-decoration:underline;text-underline-offset:4px}
+.brief .source-links,.brief p+a{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px 16px}
+.brief small{display:block;color:#526859;font-size:14px;line-height:1.65;margin-top:10px}
+.brief .metric-table{width:100%;margin:0 0 12px}
+.brief .metric-table :is(td,th){font-size:15px;padding:9px 4px;white-space:nowrap}
+.brief-note,.test-plan{background:#eaf0e6;border-radius:16px;padding:20px 24px}
+.brief-note,.brief-profile{display:flex;gap:22px;align-items:center;margin-top:22px}
+.brief-note strong{color:#185b49;font-size:22px}
+.brief-note span{font-size:15px;line-height:1.6}
+.test-plan strong{font-size:15px;color:#185b49}
+.test-plan h3{margin-top:8px}
+.brief .seo-pair{margin-bottom:18px}
+.brief .seo-pair img{max-height:300px;object-fit:contain;background:white}
+.brief-profile{margin:0 0 16px}
+.brief-profile img{border-radius:50%;object-fit:cover}
+.brief-profile h2,#ai-build h2{margin:0 0 6px}
+.resume-rows>div{display:grid;grid-template-columns:27% 1fr;gap:12px;border-top:1px solid var(--line);padding:11px 0}
+.resume-rows dt{font-weight:700;color:#183b32}
+.resume-rows dd{margin:0}
+main .closing{padding:24px 0}
+main .closing h2{font-size:24px;margin:0}
+main .closing img{display:none}
+@media screen and (max-width:820px){
+.brief{padding:32px 0}
+.brief-grid,.resume-rows>div{grid-template-columns:minmax(0,1fr);gap:20px}
+.resume-rows>div{gap:4px}
+.brief-note{align-items:flex-start;flex-direction:column;gap:6px}
+.brief .metric-table :is(td,th){padding:7px 1px;font-size:14px}
+.brief p:not(.eyebrow),.resume-rows{font-size:16px}
+.brief-profile{gap:12px}.brief-profile img{width:58px;height:58px}
+.brief-profile h2{font-size:20px}
+}
+@media print{
+body{zoom:.9}
+main #blog.brief,main #search-optimization.brief,main #market-hub.brief,main #experience.brief{break-before:auto!important;break-after:auto!important}
+main #ione.brief{break-before:page!important}
+.brief{padding:14px 0}
+.brief h2{font-size:18pt;margin-bottom:10px}
+.brief h3,.brief-note strong{font-size:12pt}
+.brief p:not(.eyebrow),.resume-rows,.brief-note span,.brief a,.brief small,.brief .seo-pair figcaption,.brief .metric-table :is(td,th){font-size:10.5pt;line-height:1.5}
+.brief .eyebrow,.brief .seo-pair,.brief-profile{margin-bottom:8px}
+.brief .seo-pair img{max-height:155px}
+.brief-note,.test-plan{padding:10px 14px}
+.brief-note{margin-top:12px}
+.resume-rows>div{padding:5px 0}
+.brief-profile img{width:45px;height:45px}
+main .closing{padding:10px 0}
+.footer{display:none!important}
+}
+@media print{body{zoom:.81}main .hero .growth-card{padding:14px 20px}main .hero .hero-data img{width:80px;height:80px}main .hero .live-breakdown{margin-block:6px}main .hero .card-caption{margin-top:6px}}
+@media print{main #campaigns{break-before:auto!important}}
+@media print{main #experience .resume-rows>div{break-before:auto!important;break-after:auto!important;page-break-before:auto!important;page-break-after:auto!important}}
